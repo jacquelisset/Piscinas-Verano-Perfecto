@@ -1,0 +1,3 @@
+Sistema de inventario MVP
+- Control de stock
+- Registro de productos
