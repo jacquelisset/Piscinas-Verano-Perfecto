@@ -9,7 +9,7 @@ Permitir la organización y administración de piscinas durante la temporada de 
 ## Integrantes
 - Dayan Millar
 - Jacqueline Contreras
--Kel Flores
+- Kel Flores
 
 ## Archivos
 - prototipo_mvp_piscinas_verano_perfecto.html
